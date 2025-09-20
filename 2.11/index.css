@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5em;
+}
+
+.content {
+    border: 1px solid green;   /* общий бордер */
+    background: cyan;
+    width: 100%;
+    min-height: 150px;
+    display: flex;             /* текст и картинка в одной линии */
+}
+
+.content p {
+    flex: 1;                   /* текст занимает всё оставшееся место */
+    padding: 5px;
+}
+
+.content img {
+    flex: 0 0 200px;            /* фиксированная ширина */
+    width: 200px;
+    height: auto;
+    display: block;
+}

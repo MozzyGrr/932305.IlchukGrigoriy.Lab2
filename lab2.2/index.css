@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.5em;
+    background: #fff;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Шапка */
+.header {
+    height: 70px;
+    line-height: 40px;
+    background: #EAEAEA;
+   
+}
+
+/* Контейнер с тремя колонками */
+.container {
+    flex: 1;
+    display: flex;
+}
+
+/* Левая колонка */
+.left-column {
+    width: 25%;
+    padding: 5px 10px;
+}
+.left-inner {
+    background: #C8FC98;
+    display: inline-block; /* под текст */
+    padding: 5px;
+}
+/* Средняя колонка */
+.middle-column {
+    flex: 1;
+    padding: 5px 10px;
+}
+
+/* Правая колонка */
+.right-column {
+    width: 200px;
+    background: #FFFF80;
+    padding: 5px 10px;
+
+}
+
+/* Красный курсив */
+.red-italic {
+    color: red;
+    font-style: italic;
+}
+
+/* Жирный */
+.bold {
+    font-weight: bold;
+}
+
+/* Футер */
+.footer {
+    text-align: center;
+    background: black;
+    padding: 5px 0;
+}
+
+.footer a {
+    color: yellow;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

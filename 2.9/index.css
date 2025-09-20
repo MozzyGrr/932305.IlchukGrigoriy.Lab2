@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f0f0f0;
+    font-family: Tahoma,Arial, sans-serif;
+    font-size: 12px;
+}
+.content {
+    width: 100%;        /* теперь блок может быть меньше окна */
+    max-width: 500px;   /* но не больше 500px */
+    height: auto;
+    margin: 10px auto;
+    background: blue;
+    color: white;
+    overflow: hidden;   /* всё, что не помещается, обрезается */
+}
+
+.content img.hamster {
+    float: right;
+    width: 50%;         /* половина ширины .content вместо 250px */
+    height: auto;
+    margin: 0 0 10px 10px;
+}

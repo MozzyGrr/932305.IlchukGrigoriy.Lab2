@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+
+.float-box {
+  margin: 15px;
+  width: 160px;
+  height: 80px;
+  background: aquamarine; 
+  margin-bottom: 15px; 
+}
+
+
+.clear-box {
+  clear: both;
+  margin: 5px;
+  background: bisque; 
+  width: 100%;
+}

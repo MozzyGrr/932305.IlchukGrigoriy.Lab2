@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size:12px;
+}
+
+/* static */
+.static {
+    background: blueviolet;
+    color: white;
+    width: 150px;
+    height: 100px;
+    margin:0;
+    position: static;
+}
+
+/* первый relative */
+.relative.first {
+    background: brown;
+    color: white;
+    width: 150px;
+    height:100px;
+    position: relative;
+}
+
+/* второй relative с наложением */
+.relative.small {
+    background: peru;
+    color: white;
+    width: 150px;
+    height:100px;
+    position: relative;
+    top: -40px;   /* сдвиг вверх */
+    left: 40px;   /* сдвиг вправо */
+}
+
+/* большой relative */
+.relative.big {
+    background: indianred;
+    color: white;
+    width: 470px;
+    height: 300px;
+
+ 
+    position: relative;
+}
+
+/* absolute внутри relative */
+.absolute {
+    background: indigo;
+    color: white;
+    width: 220px;
+    height: 150px;
+   
+    position: absolute;
+    right: 0px;
+    bottom: 60px;
+}
+
+/* fixed */
+.fixed {
+    background: green;
+    color: white;
+    height: 80px;
+    width: 80px;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+
+}

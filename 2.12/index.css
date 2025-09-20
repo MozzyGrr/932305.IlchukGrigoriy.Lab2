@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    padding-top: 5px;
+    background: white;
+    font-size: 13px;
+}
+
+.wrapper {
+    border: 2px solid green;
+    width: 100%;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* submenu — голубой фон */
+.submenu {
+    background: cyan;
+    display: flex;
+    flex-wrap: wrap;          /* меню и текст могут переноситься */
+    flex: 1;
+    gap: 5px;                /* вместо padding → расстояние между блоками */
+}
+
+/* меню */
+.menu {
+    background: bisque;
+    padding: 10px;
+    font-size: 12px;
+    line-height: 1.2;
+    flex: 0 0 200px;          /* ширина 200px */
+    min-width: 200px;
+    align-self: flex-start;   /* только под список */
+}
+
+.menu ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+.menu ul li {
+    margin: 5px 0;
+}
+
+/* контент */
+.content {
+    flex: 1;
+    background: darkgray;
+    min-width: 300px;
+    padding: 10px;
+    align-self: stretch;      /* тянется на всю высоту submenu */
+}
